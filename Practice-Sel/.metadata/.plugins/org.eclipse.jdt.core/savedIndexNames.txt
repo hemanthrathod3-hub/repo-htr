@@ -1,0 +1,4 @@
+INDEX VERSION 1.134+D:\Software\Practice-Sel\.metadata\.plugins\org.eclipse.jdt.core
+2346595903.index
+588192011.index
+1865797976.index
